@@ -1,0 +1,26 @@
+:root { --bg:#eef0fb; --sheet:#fff; --ink:#1f1b4d; --soft:#5d5a80; --mark:#ffc53d; --a:#ff6f91; --b:#2ec4b6; --c:#7b6cf6; --dot:#c9cdf0; color-scheme: light; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#131129; --sheet:#201d42; --ink:#f1efff; --soft:#b5b1d8; --dot:#302c5c; color-scheme: dark; }
+}
+* { box-sizing:border-box; }
+body { margin:0; padding-bottom:3rem; background:var(--bg) radial-gradient(var(--dot) 1.5px, transparent 1.5px) 0 0/22px 22px; color:var(--ink); font:1.1rem/1.65 "Source Serif 4", Georgia, serif; }
+nav, header, main { width:min(64rem, 100% - 2rem); margin:auto; }
+nav { display:flex; flex-wrap:wrap; gap:.5rem; padding-top:1rem; }
+nav button, nav a { font:600 1rem "Bricolage Grotesque", system-ui, sans-serif; padding:.5rem 1rem; border:2px solid var(--ink); border-radius:2rem; background:var(--sheet); color:var(--ink); cursor:pointer; text-decoration:none; }
+nav button[aria-pressed="true"] { background:var(--ink); color:var(--bg); }
+nav a { margin-left:auto; background:var(--mark); color:#1f1b4d; border-color:#1f1b4d; box-shadow:3px 3px 0 #1f1b4d; }
+nav a:active { transform:translate(3px,3px); box-shadow:none; }
+header { margin-block:1.5rem 2.5rem; padding:2.5rem 1.5rem; text-align:center; background:#4b3fbf; color:#fff; border-radius:1.5rem; box-shadow:8px 8px 0 var(--a); }
+h1, h2 { font-family:"Bricolage Grotesque", system-ui, sans-serif; line-height:1.1; margin:0; }
+h1 { font-size:clamp(3rem, 12vw, 5.5rem); font-weight:800; text-shadow:4px 4px 0 #1f1b4d; }
+input { width:min(28rem,100%); padding:.8rem 1.2rem; font:inherit; color:#1f1b4d; background:#fff; border:3px solid var(--mark); border-radius:2rem; }
+:focus-visible { outline:3px solid var(--a); outline-offset:2px; }
+main { columns:19rem; column-gap:1.75rem; }
+article { --tape:var(--a); position:relative; break-inside:avoid; margin:0 0 1.75rem; padding:1.75rem 1.25rem 1.25rem; background:var(--sheet); border:2px solid var(--ink); border-radius:1rem; box-shadow:6px 6px 0 var(--tape); }
+article:nth-child(3n+2) { --tape:var(--b); }
+article:nth-child(3n) { --tape:var(--c); }
+article::before { content:""; position:absolute; top:-.7rem; left:calc(50% - 3rem); width:6rem; height:1.4rem; background:var(--tape); opacity:.85; transform:rotate(-3deg); }
+h2 { font-size:1.6rem; font-weight:800; }
+time { display:inline-block; margin-top:.5rem; padding:0 .7rem; border:2px solid var(--tape); border-radius:2rem; font-size:.9rem; color:var(--soft); }
+article p { white-space:pre-line; overflow-wrap:anywhere; }
+article img { display:block; width:100%; height:auto; border-radius:.6rem; }

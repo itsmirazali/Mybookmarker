@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Notes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Serif+4:opsz,wght@8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav aria-label="Site menu">
+    <button type="button" data-filter="all" aria-pressed="true">All notes</button>
+    <button type="button" data-filter="pictures" aria-pressed="false">With pictures</button>
+    <a id="new" href="https://github.com" target="_blank" rel="noopener">New note</a>
+  </nav>
+  <header>
+    <h1>My Notes</h1>
+    <p>Things I want to share, sometimes with a picture.</p>
+    <input id="search" type="search" placeholder="Search notes" aria-label="Search notes">
+  </header>
+  <main id="notes"></main>
+  <script src="notes.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
